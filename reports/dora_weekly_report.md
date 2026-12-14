@@ -2,7 +2,7 @@
 
 - **리포지토리**: `HeechanKim-Lab/OSS_11`
 - **프로젝트 도메인**: Micro-Tom Rhizosphere Amplicon Pipeline
-- **생성 일시**: 2026-12-14 00:02:20 UTC
+- **생성 일시**: 2026-12-14 13:44:24 UTC
 - **평가 기간**: 최근 4주 누적 통계
 
 ---
