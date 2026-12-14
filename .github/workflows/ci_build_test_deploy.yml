@@ -103,5 +103,5 @@ jobs:
           echo "🚀 Staging/Production bundle verified and deployed successfully!"
           echo "### 🚀 Build -> Test -> Deploy Pipeline Summary" >> "$GITHUB_STEP_SUMMARY"
           echo "- **Build Artifact**: \`amplicon-build-bundle\` verified" >> "$GITHUB_STEP_SUMMARY"
-          echo "- **Matrix Tests**: Ubuntu & macOS × Python 3.9/3.10/3.11 PASSED (Coverage > 90%)" >> "$GITHUB_STEP_SUMMARY"
+          echo "- **Matrix Tests**: Ubuntu & macOS × Python 3.10/3.11/3.12 PASSED (Coverage > 90%)" >> "$GITHUB_STEP_SUMMARY"
           echo "- **Canary Status**: \`COMPLETED_100_PCT\` & Auto-Rollback Verified" >> "$GITHUB_STEP_SUMMARY"
